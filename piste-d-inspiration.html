@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Stell'Event | Créatrice d'événements sur mesure</title>
+<meta name="description" content="Mariages, fêtes privées et événements d'entreprise conçus, décorés et coordonnés sur mesure depuis Saint-Paul-Trois-Châteaux.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --nuit:#1C2B57; --nuit-2:#14203F; --bleu:#456DB8; --rose:#E071A4; --rose-fonce:#C2528A; --rose-pale:#FACEE0; --voile:#FDF1F6; --blanc:#FFFFFF;
+  --texte:#2D3748; --texte-2:#5E6782;
+  --police:"Poppins", "Helvetica Neue", Arial, sans-serif;
+  --blob:63% 37% 54% 46% / 55% 48% 52% 45%;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--police);font-size:17px;line-height:1.7;color:var(--texte);background:var(--blanc)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+b,strong{font-weight:600;color:var(--nuit)}
+.conteneur{width:min(1140px,90%);margin-inline:auto}
+h1,h2,h3{line-height:1.25;color:var(--nuit)}
+h2{font-size:clamp(30px,3.4vw,42px);font-weight:500;text-align:center}
+.surtitre{display:block;text-align:center;color:var(--rose-fonce);font-weight:600;font-size:15px;margin-bottom:8px}
+.bouton{display:inline-flex;align-items:center;gap:10px;padding:14px 30px;border-radius:999px;font-weight:600;font-size:15px;transition:background .2s,color .2s,border-color .2s}
+.bouton svg{width:16px;height:16px}
+.bouton--nuit{background:var(--nuit);color:var(--blanc)}
+.bouton--nuit:hover{background:var(--rose-fonce)}
+.bouton--rose{background:var(--rose);color:var(--blanc)}
+.bouton--rose:hover{background:var(--blanc);color:var(--nuit)}
+.photo-attente{display:flex;align-items:flex-end;justify-content:center;padding:22px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(28,43,87,.45);text-align:center;
+  background:linear-gradient(150deg,#fff 0%,var(--rose-pale) 55%,#C9D6F0 100%)}
+
+/* En-tete */
+.entete{position:fixed;inset:0 0 auto;z-index:30;transition:background .3s,box-shadow .3s}
+.entete.defile{background:rgba(20,32,63,.94);backdrop-filter:blur(10px);box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.entete .conteneur{display:flex;align-items:center;justify-content:space-between;height:86px;width:min(1280px,94%)}
+.entete__logo{background:var(--blanc);border-radius:16px;padding:6px 12px;display:block}
+.entete__logo img{height:40px;width:auto}
+.menu{display:flex;gap:28px;font-size:15px;font-weight:500;color:var(--blanc)}
+.menu a{transition:color .2s}
+.menu a:hover,.menu a.actif{color:var(--rose-pale)}
+.entete .bouton{padding:10px 22px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;border:2px solid var(--rose);background:var(--nuit-2);color:var(--blanc)}
+.entete .bouton:hover{background:var(--rose)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--blanc);margin:5px auto;border-radius:2px}
+
+/* Hero */
+.hero{position:relative;color:var(--blanc);padding:170px 0 190px;overflow:hidden;
+  background:
+    radial-gradient(60% 70% at 85% 40%,rgba(224,113,164,.35) 0%,transparent 60%),
+    radial-gradient(50% 60% at 10% 90%,rgba(69,109,184,.55) 0%,transparent 70%),
+    linear-gradient(135deg,rgba(20,32,63,.93) 0%,rgba(28,43,87,.86) 55%,rgba(42,63,120,.8) 100%),
+    url(assets/photos-provisoires/reception-plein-air.webp) center/cover}
+.hero::before{content:"";position:absolute;inset:0;opacity:.5;
+  background-image:radial-gradient(rgba(250,206,224,.55) 1px,transparent 1.5px),radial-gradient(rgba(255,255,255,.35) 1px,transparent 1.5px);
+  background-size:120px 120px,70px 70px;background-position:0 0,35px 45px}
+.hero .conteneur{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero h1{color:var(--blanc);font-size:clamp(34px,3.6vw,48px);font-weight:600;margin-bottom:24px}
+.hero p{font-size:18px;color:rgba(255,255,255,.88);max-width:520px}
+.hero p+p{margin-top:16px}
+.hero b{color:var(--blanc)}
+.hero .bouton{margin-top:34px}
+.hero__visuel{position:relative;width:min(470px,100%);aspect-ratio:1;justify-self:center}
+.hero__blob{position:absolute;inset:0;border-radius:var(--blob);overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.hero__blob .photo-attente{width:100%;height:100%}
+.bulle{position:absolute;border-radius:50%;overflow:hidden;border:4px solid var(--blanc);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.bulle .photo-attente{width:100%;height:100%;padding:0}
+.bulle--1{width:78px;height:78px;top:4%;right:4%}
+.bulle--2{width:62px;height:62px;top:30%;left:-4%}
+.bulle--3{width:70px;height:70px;bottom:6%;right:-2%}
+.coeur{position:absolute;top:8%;left:16%;width:52px;height:52px;border-radius:50% 50% 50% 8%;background:var(--rose);display:grid;place-items:center;color:var(--blanc);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.coeur svg{width:24px;height:24px}
+.vague{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:120px;display:block}
+
+/* Qui suis-je */
+.section{padding:100px 0;position:relative}
+.qui .conteneur{max-width:760px}
+.qui h2{margin-bottom:34px}
+.qui p{margin-bottom:18px}
+.qui ul{margin:0 0 22px 22px}
+.qui li{margin-bottom:8px}
+.qui__fin{font-weight:600;color:var(--nuit)}
+.flottant{position:absolute;border-radius:50%;overflow:hidden;box-shadow:0 14px 30px rgba(28,43,87,.18)}
+.flottant img,.flottant .photo-attente{width:100%;height:100%;object-fit:cover}
+.flottant--portrait{width:190px;height:190px;left:6%;top:180px;border:5px solid var(--rose-pale)}
+.flottant--portrait img{object-position:50% 25%}
+.flottant--a{width:120px;height:120px;right:7%;top:140px;border:4px solid var(--rose)}
+.flottant--b{width:58px;height:58px;left:15%;bottom:120px;border:3px solid var(--bleu)}
+.flottant--c{width:74px;height:74px;right:13%;bottom:90px;border:3px solid var(--rose-pale)}
+
+/* Prestations */
+.prestations{background:var(--voile);padding:130px 0 140px}
+.prestations .vague-haut{position:absolute;top:-1px;left:0;width:100%;height:90px;transform:scaleY(-1)}
+.tuiles{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:70px;align-items:start}
+.tuile{position:relative;border-radius:44px;overflow:hidden;aspect-ratio:4/5;display:block;box-shadow:0 18px 40px rgba(28,43,87,.14);transition:transform .25s}
+.tuile:hover{transform:translateY(-6px)}
+.tuile .photo-attente{position:absolute;inset:0}
+.tuile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,32,63,.35),rgba(20,32,63,.7))}
+.tuile__texte{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;color:var(--blanc)}
+.tuile h3{color:var(--blanc);font-size:24px;font-weight:600;margin-bottom:10px}
+.tuile p{font-size:15px;opacity:.9;max-width:260px}
+.tuile:nth-child(2){margin-top:-60px}
+.tuile:nth-child(1),.tuile:nth-child(3){margin-top:40px}
+
+/* Confiance */
+.confiance .conteneur{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.confiance__visuel{position:relative;aspect-ratio:1.05;width:100%}
+.confiance__visuel .hero__blob{border-radius:42% 58% 48% 52% / 60% 40% 60% 40%;box-shadow:0 24px 50px rgba(28,43,87,.18)}
+.confiance__visuel .coeur{top:2%;left:10%}
+.confiance__visuel .bulle--3{bottom:2%;right:6%;width:84px;height:84px}
+.confiance h2{text-align:center;margin-bottom:22px}
+.confiance .surtitre{text-align:center}
+.confiance__intro{margin-bottom:26px}
+.atouts{list-style:none;display:grid;gap:18px}
+.atouts li{display:flex;gap:16px;align-items:flex-start;font-size:15px}
+.atouts i{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--voile);color:var(--rose-fonce)}
+.atouts li:nth-child(even) i{color:var(--bleu);background:#EAF0FA}
+.atouts i svg{width:18px;height:18px}
+
+/* Etapes en cartes */
+.etapes{padding:40px 0 110px}
+.etapes__grille{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:60px}
+.etape{background:var(--blanc);border-radius:36px 36px 36px 8px;padding:34px 26px;box-shadow:0 16px 40px rgba(28,43,87,.12);text-align:center}
+.etape:nth-child(even){background:var(--rose);color:var(--blanc);border-radius:36px 36px 8px 36px}
+.etape:nth-child(even) h3{color:var(--blanc)}
+.etape b{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 18px;border-radius:50%;background:var(--voile);color:var(--rose-fonce);font-size:22px}
+.etape:nth-child(even) b{background:rgba(255,255,255,.2);color:var(--blanc)}
+.etape h3{font-size:19px;font-weight:600;margin-bottom:10px}
+.etape p{font-size:15px;line-height:1.6}
+.etape:nth-child(odd) p{color:var(--texte-2)}
+
+/* Instagram */
+.insta{background:var(--voile);padding:90px 0}
+.insta__grille{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:46px}
+.insta__grille .photo-attente{aspect-ratio:1;border-radius:24px;font-size:11px}
+.insta__lien{text-align:center;margin-top:34px}
+
+/* Appel final */
+.appel{padding:110px 0 120px;text-align:center;position:relative;overflow:hidden}
+.appel h2{max-width:760px;margin:0 auto 16px}
+.appel p{color:var(--texte-2);max-width:560px;margin:0 auto 34px}
+.pointilles{position:absolute;width:520px;height:260px;left:-60px;bottom:10px;opacity:.5;pointer-events:none}
+.pointilles--2{left:auto;right:-80px;top:20px;bottom:auto;transform:scaleX(-1)}
+
+/* Contact */
+.contact{padding:0 0 110px}
+.contact__bloc{display:grid;grid-template-columns:.9fr 1.1fr;border-radius:40px;overflow:hidden;box-shadow:0 20px 50px rgba(28,43,87,.14)}
+.contact__infos{background:var(--nuit);color:var(--blanc);padding:50px 44px}
+.contact__infos h3{color:var(--blanc);font-size:26px;font-weight:600;margin-bottom:28px}
+.contact__infos a,.contact__infos div{display:flex;gap:14px;align-items:flex-start;margin-bottom:22px}
+.contact__infos i{flex:none;color:var(--rose)}
+.contact__infos i svg{width:22px;height:22px}
+.contact__infos small{display:block;font-weight:600;font-size:15px}
+.contact__infos span{font-size:15px;opacity:.85}
+.contact__infos a:hover span{color:var(--rose-pale);opacity:1}
+form{background:var(--blanc);padding:50px 44px;display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500;color:var(--nuit)}
+input,select,textarea{font:inherit;font-size:15px;border:1px solid #E2E5EE;border-radius:14px;padding:13px 16px;color:var(--texte);outline:none;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--rose)}
+.form__ligne{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .bouton{justify-self:start;border:0;cursor:pointer}
+
+/* Pied */
+.pied{background:var(--nuit-2);color:rgba(255,255,255,.82);padding:70px 0 30px;font-size:14px}
+.pied__grille{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:50px}
+.pied__logo{background:var(--blanc);border-radius:20px;padding:10px;display:inline-block;margin-bottom:18px}
+.pied__logo img{height:96px;width:auto}
+.pied h4{color:var(--blanc);font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:6px;margin-bottom:18px}
+.pied__coord a,.pied__coord div{display:flex;gap:12px;margin-bottom:14px}
+.pied__coord i{color:var(--rose)}
+.pied__coord i svg{width:18px;height:18px}
+.pied__liens{display:grid;gap:8px}
+.pied a:hover{color:var(--rose-pale)}
+.pied__bas{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:50px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);font-size:13px}
+
+@media (max-width:1020px){
+  .menu,.entete .bouton{display:none}
+  .burger{display:block}
+  .entete{background:rgba(20,32,63,.94)}
+  .entete.ouvert .menu{display:flex;flex-direction:column;position:absolute;top:86px;left:0;right:0;background:var(--nuit-2);padding:20px 5%;gap:16px}
+  .hero .conteneur,.confiance .conteneur{grid-template-columns:1fr}
+  .hero{padding:140px 0 170px}
+  .flottant{display:none}
+  .flottant--portrait{display:block;position:static;margin:0 auto 34px;width:170px;height:170px}
+  .tuiles{grid-template-columns:1fr 1fr}
+  .tuile:nth-child(n){margin-top:0}
+  .etapes__grille,.insta__grille{grid-template-columns:1fr 1fr}
+  .contact__bloc{grid-template-columns:1fr}
+  .pied__grille{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .entete .conteneur{height:72px}
+  .entete__logo img{height:32px}
+  .entete.ouvert .menu{top:72px}
+  .hero{padding:120px 0 130px}
+  .hero__visuel{width:86%}
+  .vague{height:70px}
+  .section{padding:70px 0}
+  .prestations{padding:90px 0 100px}
+  .tuiles,.etapes__grille,.form__ligne,.pied__grille{grid-template-columns:1fr}
+  .tuile{aspect-ratio:5/4;border-radius:34px}
+  .insta__grille{gap:10px}
+  .contact__infos,form{padding:34px 24px}
+  .contact__bloc{border-radius:30px}
+  .pointilles{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.avec-photo{background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="fleche" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 12h8M13 9l3 3-3 3"/></symbol>
+  <symbol id="coeur" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+  <symbol id="loupe" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M20 20l-4.3-4.3"/></symbol>
+  <symbol id="coche" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 12l3 3 5-6M8 2v4M16 2v4"/></symbol>
+  <symbol id="bulle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="reseau" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><rect x="3" y="16" width="6" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><rect x="15" y="16" width="6" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M12 8v4M6 16v-4h12v4"/></symbol>
+  <symbol id="etoile" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
+  <symbol id="tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 6l9 7 9-7"/></symbol>
+  <symbol id="lieu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+</svg>
+
+<header class="entete">
+  <div class="conteneur">
+    <a href="#" class="entete__logo"><img src="assets/logo-stellevent-texte.webp" alt="Stell'Event, créatrice d'événements sur mesure"></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#" class="actif" aria-current="page">Accueil</a>
+      <a href="#qui">Qui suis-je&nbsp;?</a>
+      <a href="#prestations">Prestations</a>
+      <a href="#etapes">Comment ça se passe&nbsp;?</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="bouton">Demandez un devis</a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="conteneur">
+    <div>
+      <h1>Organisation et décoration d'événements sur mesure dans la Drôme</h1>
+      <p><b>Stell'Event</b> donne vie à vos plus beaux événements : <b>mariages</b>, <b>fêtes privées</b> et <b>événements d'entreprise</b>, de la première idée jusqu'au dernier invité.</p>
+      <p>Créatrice d'événements, je conçois, décore et coordonne chaque détail pour que vous profitiez pleinement du moment, <b>sans le stress de l'organisation</b>.</p>
+      <a href="#contact" class="bouton bouton--rose">Parlons de votre projet <svg><use href="#fleche"/></svg></a>
+    </div>
+    <div class="hero__visuel">
+      <div class="hero__blob"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/allee-ceremonie.webp)" role="img" aria-label="Allée de cérémonie"></div></div>
+      <div class="bulle bulle--1"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/roses-poudrees.webp)" role="img" aria-label="Roses poudrées"></div></div>
+      <div class="bulle bulle--2"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/anniversaire-ballons-roses.webp)" role="img" aria-label="Décor d'anniversaire en ballons roses"></div></div>
+      <div class="bulle bulle--3"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/hortensias-roses.webp)" role="img" aria-label="Hortensias roses"></div></div>
+      <div class="coeur"><svg><use href="#coeur"/></svg></div>
+    </div>
+  </div>
+  <svg class="vague" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 120V70C240 10 520 0 760 40s480 70 680 10v70z"/></svg>
+</section>
+
+<section class="section qui" id="qui">
+  <div class="flottant flottant--portrait"><img src="assets/portrait-stella.jpg" alt="Stella, fondatrice de Stell'Event"></div>
+  <div class="flottant flottant--a"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/table-roses-bougies.webp)" role="img" aria-label="Table décorée de roses et de bougies"></div></div>
+  <div class="flottant flottant--b"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/ballons-pastel.webp)" role="img" aria-label="Ballons pastel"></div></div>
+  <div class="flottant flottant--c"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/roses-poudrees.webp)" role="img" aria-label="Roses poudrées"></div></div>
+  <div class="conteneur">
+    <h2>Qui suis-je&nbsp;?</h2>
+    <p>Je suis <b>Stella</b>, fondatrice de <b>Stell'Event</b>. Chez Stell'Event, on ne se contente pas d'organiser des événements : on crée des <b>expériences mémorables</b>.</p>
+    <p>Animée par le goût du challenge, le sens du détail et une énergie débordante, j'ai lancé Stell'Event pour apporter un souffle nouveau à vos réceptions. Mon approche repose sur trois piliers :</p>
+    <ul>
+      <li><b>L'écoute et la créativité</b> : un concept original adapté à votre identité et à votre budget.</li>
+      <li><b>La rigueur</b> : les meilleurs prestataires et chaque détail logistique anticipé.</li>
+      <li><b>L'humain</b> : une présence bienveillante et réactive, du premier rendez-vous jusqu'au démontage.</li>
+    </ul>
+    <p class="qui__fin">Avec Stell'Event, un événement fluide, esthétique et 100 % réussi.</p>
+  </div>
+</section>
+
+<section class="prestations" id="prestations" style="position:relative">
+  <svg class="vague-haut" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 90V40C300 0 600 10 900 40s400 40 540 10v40z"/></svg>
+  <div class="conteneur">
+    <h2>Mes prestations</h2>
+    <div class="tuiles">
+      <a href="#contact" class="tuile"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/table-menu-mariage.webp)" role="img" aria-label="Table de mariage"></div><div class="tuile__texte"><h3>Wedding planner : décoration et organisation de mariage</h3><p>De la première idée jusqu'au «&nbsp;Oui&nbsp;».</p></div></a>
+      <a href="#contact" class="tuile"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/arche-anniversaire.webp)" role="img" aria-label="Arche de ballons pour un anniversaire"></div><div class="tuile__texte"><h3>Organisation d'événements privés</h3><p>Anniversaires, baptêmes, baby showers, EVJF et EVG, demandes en mariage.</p></div></a>
+      <a href="#contact" class="tuile"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/soiree-entreprise-lumiere.webp)" role="img" aria-label="Soirée d'entreprise"></div><div class="tuile__texte"><h3>Organisation d'événements professionnels</h3><p>Séminaires, soirées d'entreprise, inaugurations, lancements de produit.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="section confiance">
+  <div class="conteneur">
+    <div class="confiance__visuel">
+      <div class="hero__blob"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/salle-de-reception.webp)" role="img" aria-label="Salle de réception"></div></div>
+      <div class="coeur"><svg><use href="#coeur"/></svg></div>
+      <div class="bulle bulle--3"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/centre-de-table-fleurs.webp)" role="img" aria-label="Centre de table fleuri"></div></div>
+    </div>
+    <div>
+      <span class="surtitre">L'engagement Stell'Event</span>
+      <h2>Pourquoi me faire confiance&nbsp;?</h2>
+      <p class="confiance__intro">Que ce soit pour un événement d'entreprise, un lancement, un séminaire ou une célébration privée, mon engagement est le même : faire de votre journée une réussite totale.</p>
+      <ul class="atouts">
+        <li><i><svg><use href="#loupe"/></svg></i><span><b>100 % personnalisé</b> : chaque détail est imaginé selon votre personnalité et vos goûts.</span></li>
+        <li><i><svg><use href="#coche"/></svg></i><span><b>Zéro charge mentale</b> : vous êtes l'invité d'honneur de votre propre événement.</span></li>
+        <li><i><svg><use href="#bulle"/></svg></i><span><b>Un interlocuteur unique</b> : une gestion fluide et réactive de tous vos prestataires.</span></li>
+        <li><i><svg><use href="#reseau"/></svg></i><span><b>Respect de votre budget</b> : des solutions créatives et optimisées, des devis clairs.</span></li>
+        <li><i><svg><use href="#etoile"/></svg></i><span><b>Une signature créative</b> : des événements modernes, fluides et élégants.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="etapes" id="etapes">
+  <div class="conteneur">
+    <span class="surtitre">De l'idée au jour J</span>
+    <h2>Comment ça se passe&nbsp;?</h2>
+    <div class="etapes__grille">
+      <div class="etape"><b>1</b><h3>Parlons de votre projet</h3><p>Un premier échange offert, par téléphone, en visio ou autour d'un café.</p></div>
+      <div class="etape"><b>2</b><h3>Imaginons votre événement</h3><p>Thème, prestataires, scénographie et rétroplanning : un concept qui vous ressemble.</p></div>
+      <div class="etape"><b>3</b><h3>Un devis sur mesure</h3><p>Une proposition claire, détaillée et ajustée à votre budget.</p></div>
+      <div class="etape"><b>4</b><h3>Place à la magie</h3><p>Le jour J, je coordonne tout en coulisses. Vous profitez de chaque instant.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="insta">
+  <div class="conteneur">
+    <span class="surtitre">@stell_event</span>
+    <h2>Suivez mes créations</h2>
+    <div class="insta__grille">
+      <div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/hortensias-roses.webp)" role="img" aria-label="Hortensias roses"></div><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/baby-shower-lettres.webp)" role="img" aria-label="Décor de baby shower"></div><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/table-fleurie-coloree.webp)" role="img" aria-label="Table fleurie"></div><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/diner-entreprise-fleuri.webp)" role="img" aria-label="Dîner d'entreprise"></div>
+    </div>
+    <div class="insta__lien"><a href="#" class="bouton bouton--nuit"><svg style="width:18px;height:18px"><use href="#insta"/></svg>Voir sur Instagram</a></div>
+  </div>
+</section>
+
+<section class="appel">
+  <svg class="pointilles" viewBox="0 0 520 260" aria-hidden="true"><path d="M10 240C80 120 200 220 260 140S360 20 510 40" fill="none" stroke="#C2528A" stroke-width="3" stroke-dasharray="10 12" stroke-linecap="round"/></svg>
+  <svg class="pointilles pointilles--2" viewBox="0 0 520 260" aria-hidden="true"><path d="M10 240C80 120 200 220 260 140S360 20 510 40" fill="none" stroke="#456DB8" stroke-width="3" stroke-dasharray="10 12" stroke-linecap="round"/></svg>
+  <div class="conteneur">
+    <h2>Vous rêvez votre événement, Stell'Event le réalise</h2>
+    <p>Une date, un lieu ou simplement une envie ? Discutons ensemble de votre projet lors d'un premier échange offert et sans engagement.</p>
+    <a href="#contact" class="bouton bouton--nuit">Demandez un devis <svg><use href="#fleche"/></svg></a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="conteneur">
+    <div class="contact__bloc">
+      <div class="contact__infos">
+        <h3>Contactez-moi</h3>
+        <a href="tel:+33634186564"><i><svg><use href="#tel"/></svg></i><div style="margin:0;display:block"><small>Téléphone</small><span>06 34 18 65 64</span></div></a>
+        <a href="mailto:contact-info@stellevent.com"><i><svg><use href="#mail"/></svg></i><div style="margin:0;display:block"><small>E-mail</small><span>contact-info@stellevent.com</span></div></a>
+        <a href="#"><i><svg><use href="#insta"/></svg></i><div style="margin:0;display:block"><small>Instagram et TikTok</small><span>@stell_event</span></div></a>
+        <div><i><svg><use href="#lieu"/></svg></i><div style="margin:0;display:block"><small>Basée à</small><span>Saint-Paul-Trois-Châteaux (26)</span></div></div>
+      </div>
+      <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Message envoyé (maquette)'">
+        <div class="form__ligne"><label>Nom<input required autocomplete="name"></label><label>E-mail<input type="email" required autocomplete="email"></label></div>
+        <div class="form__ligne"><label>Type d'événement<select><option>Mariage</option><option>Événement privé</option><option>Événement professionnel</option></select></label><label>Date envisagée<input type="date"></label></div>
+        <label>Votre projet<textarea rows="4"></textarea></label>
+        <button class="bouton bouton--rose">Envoyer ma demande <svg><use href="#fleche"/></svg></button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div class="pied__grille">
+      <div>
+        <div class="pied__logo"><img src="assets/logo-stellevent-complet.webp" alt="Stell'Event"></div>
+        <p>Stell'Event, créatrice d'événements sur mesure : mariages, fêtes privées et événements d'entreprise, imaginés et coordonnés avec soin.</p>
+      </div>
+      <div class="pied__coord">
+        <h4>Coordonnées</h4>
+        <a href="mailto:contact-info@stellevent.com"><i><svg><use href="#mail"/></svg></i>contact-info@stellevent.com</a>
+        <a href="tel:+33634186564"><i><svg><use href="#tel"/></svg></i>06 34 18 65 64</a>
+        <div><i><svg><use href="#lieu"/></svg></i>26130 Saint-Paul-Trois-Châteaux</div>
+      </div>
+      <div>
+        <h4>Liens rapides</h4>
+        <nav class="pied__liens"><a href="#">Accueil</a><a href="#qui">Qui suis-je&nbsp;?</a><a href="#prestations">Prestations</a><a href="#etapes">Comment ça se passe&nbsp;?</a><a href="#contact">Contact</a></nav>
+      </div>
+    </div>
+    <div class="pied__bas"><span>© 2026 Stell'Event. Tous droits réservés.</span><a href="#">Mentions légales</a><a href="#">Politique de confidentialité</a></div>
+  </div>
+</footer>
+
+<script>
+const entete=document.querySelector('.entete'),burger=document.querySelector('.burger');
+const majEntete=()=>entete.classList.toggle('defile',scrollY>30);
+addEventListener('scroll',majEntete,{passive:true});majEntete();
+burger.addEventListener('click',()=>{const o=entete.classList.toggle('ouvert');burger.setAttribute('aria-expanded',o)});
+document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>{entete.classList.remove('ouvert');burger.setAttribute('aria-expanded','false')}));
+</script>
+</body>
+</html>
