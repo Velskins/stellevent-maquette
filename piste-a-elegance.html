@@ -56,7 +56,8 @@ h2 em,h1 em{font-style:italic;color:var(--bleu)}
 .hero__cartouche{position:absolute;left:-46px;bottom:52px;background:var(--ivoire);padding:20px 26px;border:1px solid var(--ligne);max-width:240px}
 .hero__cartouche strong{display:block;font-family:var(--titre);font-size:26px;font-weight:500;color:var(--nuit);line-height:1.15}
 .hero__cartouche span{font-size:13px;color:var(--texte-2)}
-.etincelle{position:absolute;width:26px;height:26px;color:var(--rose)}
+.etincelle{position:absolute;width:44px;height:auto;filter:drop-shadow(0 6px 10px rgba(31,44,85,.15))}
+.bandeau img{height:24px;width:auto;align-self:center}
 
 /* Bandeau */
 .bandeau{border-block:1px solid var(--ligne);padding:26px 0;overflow:hidden}
@@ -103,7 +104,7 @@ h2 em,h1 em{font-style:italic;color:var(--bleu)}
 .citation blockquote{font-family:var(--titre);font-size:clamp(32px,4.2vw,52px);font-style:italic;line-height:1.25;max-width:900px;margin:22px auto 40px}
 .citation .bouton{border-color:var(--rose-pale);color:var(--ivoire)}
 .citation .bouton:hover{background:var(--rose-pale);color:var(--nuit)}
-.citation .etincelle{color:var(--rose-pale);opacity:.7}
+.citation .etincelle{width:54px}
 
 /* Contact */
 .contact .conteneur{display:grid;grid-template-columns:1fr 1fr;gap:80px}
@@ -160,7 +161,6 @@ form .bouton{justify-self:start;cursor:pointer;margin-top:10px}
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="etincelle" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></symbol></svg>
 
 <header class="entete">
   <div class="conteneur">
@@ -191,13 +191,12 @@ form .bouton{justify-self:start;cursor:pointer;margin-top:10px}
     <div class="hero__visuel">
       <div class="arche"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/centre-de-table-fleurs.webp)" role="img" aria-label="Centre de table fleuri"></div></div>
       <div class="hero__cartouche"><strong>Vous rêvez, Stell'Event réalise.</strong><span>Premier échange offert</span></div>
-      <svg class="etincelle" style="top:-14px;right:30px"><use href="#etincelle"/></svg>
-      <svg class="etincelle" style="top:60px;right:-20px;width:14px;height:14px;color:var(--bleu)"><use href="#etincelle"/></svg>
+      <img class="etincelle" src="assets/etoile-stellevent.webp" alt="" style="top:-30px;right:14px">
     </div>
   </div>
 </section>
 
-<div class="bandeau"><div class="conteneur"><span>Mariages</span><i>✦</i><span>Anniversaires</span><i>✦</i><span>Baby showers</span><i>✦</i><span>Séminaires</span><i>✦</i><span>Soirées d'entreprise</span></div></div>
+<div class="bandeau"><div class="conteneur"><span>Mariages</span><img src="assets/etoile-stellevent.webp" alt=""><span>Anniversaires</span><img src="assets/etoile-stellevent.webp" alt=""><span>Baby showers</span><img src="assets/etoile-stellevent.webp" alt=""><span>Séminaires</span><img src="assets/etoile-stellevent.webp" alt=""><span>Soirées d'entreprise</span></div></div>
 
 <section class="section qui" id="qui">
   <div class="conteneur">
@@ -245,8 +244,7 @@ form .bouton{justify-self:start;cursor:pointer;margin-top:10px}
 </section>
 
 <section class="citation">
-  <svg class="etincelle" style="top:70px;left:12%"><use href="#etincelle"/></svg>
-  <svg class="etincelle" style="bottom:80px;right:14%;width:18px;height:18px"><use href="#etincelle"/></svg>
+  <img class="etincelle" src="assets/etoile-stellevent.webp" alt="" style="top:64px;left:12%">
   <div class="conteneur">
     <p class="surtitre" style="color:var(--rose-pale)">Une date à fêter&nbsp;?</p>
     <blockquote>Des événements qui marquent les esprits, pensés sur mesure.</blockquote>

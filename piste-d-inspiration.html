@@ -73,8 +73,7 @@ h2{font-size:clamp(30px,3.4vw,42px);font-weight:500;text-align:center}
 .bulle--1{width:78px;height:78px;top:4%;right:4%}
 .bulle--2{width:62px;height:62px;top:30%;left:-4%}
 .bulle--3{width:70px;height:70px;bottom:6%;right:-2%}
-.coeur{position:absolute;top:8%;left:16%;width:52px;height:52px;border-radius:50% 50% 50% 8%;background:var(--rose);display:grid;place-items:center;color:var(--blanc);box-shadow:0 10px 24px rgba(0,0,0,.25)}
-.coeur svg{width:24px;height:24px}
+.coeur{position:absolute;top:2%;left:12%;width:74px;height:auto;filter:drop-shadow(0 10px 16px rgba(0,0,0,.28))}
 .vague{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:120px;display:block}
 
 /* Qui suis-je */
@@ -111,16 +110,15 @@ h2{font-size:clamp(30px,3.4vw,42px);font-weight:500;text-align:center}
 .confiance .conteneur{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
 .confiance__visuel{position:relative;aspect-ratio:1.05;width:100%}
 .confiance__visuel .hero__blob{border-radius:42% 58% 48% 52% / 60% 40% 60% 40%;box-shadow:0 24px 50px rgba(28,43,87,.18)}
-.confiance__visuel .coeur{top:2%;left:10%}
+.confiance__visuel .coeur{top:-4%;left:8%;width:80px}
 .confiance__visuel .bulle--3{bottom:2%;right:6%;width:84px;height:84px}
 .confiance h2{text-align:center;margin-bottom:22px}
 .confiance .surtitre{text-align:center}
 .confiance__intro{margin-bottom:26px}
 .atouts{list-style:none;display:grid;gap:18px}
 .atouts li{display:flex;gap:16px;align-items:flex-start;font-size:15px}
-.atouts i{flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--voile);color:var(--rose-fonce)}
-.atouts li:nth-child(even) i{color:var(--bleu);background:#EAF0FA}
-.atouts i svg{width:18px;height:18px}
+.atouts img{flex:none;width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid var(--voile);box-shadow:0 6px 14px rgba(28,43,87,.12)}
+.atouts li{align-items:center}
 
 /* Etapes en cartes */
 .etapes{padding:40px 0 110px}
@@ -218,12 +216,6 @@ form .bouton{justify-self:start;border:0;cursor:pointer}
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="fleche" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 12h8M13 9l3 3-3 3"/></symbol>
-  <symbol id="coeur" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
-  <symbol id="loupe" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M20 20l-4.3-4.3"/></symbol>
-  <symbol id="coche" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 12l3 3 5-6M8 2v4M16 2v4"/></symbol>
-  <symbol id="bulle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
-  <symbol id="reseau" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><rect x="3" y="16" width="6" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><rect x="15" y="16" width="6" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M12 8v4M6 16v-4h12v4"/></symbol>
-  <symbol id="etoile" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
   <symbol id="tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
   <symbol id="mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 6l9 7 9-7"/></symbol>
   <symbol id="lieu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
@@ -259,7 +251,7 @@ form .bouton{justify-self:start;border:0;cursor:pointer}
       <div class="bulle bulle--1"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/roses-poudrees.webp)" role="img" aria-label="Roses poudrées"></div></div>
       <div class="bulle bulle--2"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/anniversaire-ballons-roses.webp)" role="img" aria-label="Décor d'anniversaire en ballons roses"></div></div>
       <div class="bulle bulle--3"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/hortensias-roses.webp)" role="img" aria-label="Hortensias roses"></div></div>
-      <div class="coeur"><svg><use href="#coeur"/></svg></div>
+      <img class="coeur" src="assets/etoile-stellevent.webp" alt="">
     </div>
   </div>
   <svg class="vague" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 120V70C240 10 520 0 760 40s480 70 680 10v70z"/></svg>
@@ -299,7 +291,7 @@ form .bouton{justify-self:start;border:0;cursor:pointer}
   <div class="conteneur">
     <div class="confiance__visuel">
       <div class="hero__blob"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/salle-de-reception.webp)" role="img" aria-label="Salle de réception"></div></div>
-      <div class="coeur"><svg><use href="#coeur"/></svg></div>
+      <img class="coeur" src="assets/etoile-stellevent.webp" alt="">
       <div class="bulle bulle--3"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/centre-de-table-fleurs.webp)" role="img" aria-label="Centre de table fleuri"></div></div>
     </div>
     <div>
@@ -307,11 +299,11 @@ form .bouton{justify-self:start;border:0;cursor:pointer}
       <h2>Pourquoi me faire confiance&nbsp;?</h2>
       <p class="confiance__intro">Que ce soit pour un événement d'entreprise, un lancement, un séminaire ou une célébration privée, mon engagement est le même : faire de votre journée une réussite totale.</p>
       <ul class="atouts">
-        <li><i><svg><use href="#loupe"/></svg></i><span><b>100 % personnalisé</b> : chaque détail est imaginé selon votre personnalité et vos goûts.</span></li>
-        <li><i><svg><use href="#coche"/></svg></i><span><b>Zéro charge mentale</b> : vous êtes l'invité d'honneur de votre propre événement.</span></li>
-        <li><i><svg><use href="#bulle"/></svg></i><span><b>Un interlocuteur unique</b> : une gestion fluide et réactive de tous vos prestataires.</span></li>
-        <li><i><svg><use href="#reseau"/></svg></i><span><b>Respect de votre budget</b> : des solutions créatives et optimisées, des devis clairs.</span></li>
-        <li><i><svg><use href="#etoile"/></svg></i><span><b>Une signature créative</b> : des événements modernes, fluides et élégants.</span></li>
+        <li><img src="assets/photos-provisoires/carte-marque-places.webp" alt="Marque-places personnalisés"><span><b>100 % personnalisé</b> : chaque détail est imaginé selon votre personnalité et vos goûts.</span></li>
+        <li><img src="assets/photos-provisoires/carte-toast.webp" alt="Toast au champagne"><span><b>Zéro charge mentale</b> : vous êtes l'invité d'honneur de votre propre événement.</span></li>
+        <li><img src="assets/photos-provisoires/carte-telephone.webp" alt="Organisatrice au téléphone"><span><b>Un interlocuteur unique</b> : une gestion fluide et réactive de tous vos prestataires.</span></li>
+        <li><img src="assets/photos-provisoires/carte-planning-cafe.webp" alt="Planning et café"><span><b>Respect de votre budget</b> : des solutions créatives et optimisées, des devis clairs.</span></li>
+        <li><img src="assets/photos-provisoires/carte-bouquet.webp" alt="Bouquet pastel"><span><b>Une signature créative</b> : des événements modernes, fluides et élégants.</span></li>
       </ul>
     </div>
   </div>

@@ -20,3 +20,11 @@ Photos libres d'Unsplash (licence Unsplash), seulement pour montrer le style à 
 | `roses-poudrees.webp` | https://unsplash.com/photos/ (image `photo-1582874576091-26fa231ce87c`) |
 | `table-menu-mariage.webp` | https://unsplash.com/photos/ (image `photo-1560145726-2ef8f8d77913`) |
 | `baby-shower-lettres.webp` | https://unsplash.com/photos/ (image `photo-1768776181652-d640d88a75f0`) |
+| `carte-moodboard.webp` | https://unsplash.com/photos/ (image `photo-1719938570902-6fe35719cde9`) |
+| `carte-carnet-mariage.webp` | https://unsplash.com/photos/ (image `photo-1509316554658-04f9287cdb78`) |
+| `carte-mains.webp` | https://unsplash.com/photos/ (image `photo-1564020435666-f67ed5319a32`) |
+| `carte-marque-places.webp` | https://unsplash.com/photos/ (image `photo-1542617270-ca45a284c846`) |
+| `carte-toast.webp` | https://unsplash.com/photos/ (image `photo-1628336707631-68131ca720c3`) |
+| `carte-telephone.webp` | https://unsplash.com/photos/ (image `photo-1520333789090-1afc82db536a`) |
+| `carte-planning-cafe.webp` | https://unsplash.com/photos/ (image `photo-1506784983877-45594efa4cbe`) |
+| `carte-bouquet.webp` | https://unsplash.com/photos/ (image `photo-1708077809012-4740dd43bd53`) |
