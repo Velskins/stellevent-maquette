@@ -16,9 +16,6 @@ Photos libres d'Unsplash (licence Unsplash), seulement pour montrer le style à 
 | `diner-entreprise-fleuri.webp` | https://unsplash.com/photos/ (image `photo-1511795409834-ef04bbd61622`) |
 | `salle-de-reception.webp` | https://unsplash.com/photos/ (image `photo-1651313948618-31644c7fec18`) |
 | `soiree-entreprise-lumiere.webp` | https://unsplash.com/photos/ (image `photo-1653821355736-0c2598d0a63e`) |
-| `reception-plein-air.webp` | https://unsplash.com/photos/ (image `photo-1772127822525-7eda37383b9f`) |
-| `roses-poudrees.webp` | https://unsplash.com/photos/ (image `photo-1582874576091-26fa231ce87c`) |
-| `table-menu-mariage.webp` | https://unsplash.com/photos/ (image `photo-1560145726-2ef8f8d77913`) |
 | `baby-shower-lettres.webp` | https://unsplash.com/photos/ (image `photo-1768776181652-d640d88a75f0`) |
 | `carte-moodboard.webp` | https://unsplash.com/photos/ (image `photo-1719938570902-6fe35719cde9`) |
 | `carte-carnet-mariage.webp` | https://unsplash.com/photos/ (image `photo-1509316554658-04f9287cdb78`) |
