@@ -4,12 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFF9F6">
 <title>Stell'Event | Créatrice d'événements sur mesure</title>
 <meta name="description" content="Mariages, fêtes privées et événements d'entreprise conçus, décorés et coordonnés sur mesure par Stell'Event, créatrice d'événements.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/festive.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,500..600,100;1,9..144,500..600,100&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/logo-stellevent-2.webp" type="image/webp">
+<link rel="stylesheet" href="v2.css">
 </head>
 <body>
 
@@ -18,157 +20,243 @@
   <symbol id="tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
   <symbol id="mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 6l9 7 9-7"/></symbol>
   <symbol id="insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="tiktok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.5 3 2.5 5 5.5 5"/></symbol>
 </svg>
+
+<a class="visuellement-cache" href="#contenu">Aller au contenu</a>
 
 <header class="entete">
   <div class="conteneur">
-    <a href="index.html" class="entete__logo"><img src="assets/logo-stellevent-2.webp" alt="Stell'Event, créatrice d'événements sur mesure"></a>
+    <a href="index.html" class="entete__logo" aria-label="Stell'Event, accueil"><img src="assets/logo-stellevent-2.webp" alt="Stell'Event, créatrice d'événements sur mesure"></a>
     <nav class="menu" aria-label="Menu principal">
-      <a href="#qui">Qui suis-je&nbsp;?</a>
       <a href="#prestations">Prestations</a>
+      <a href="#qui">Qui suis-je&nbsp;?</a>
       <a href="#etapes">Comment ça se passe&nbsp;?</a>
-      <a href="#contact">Contact</a>
+      <a href="#galerie">Galerie</a>
     </nav>
-    <a href="#contact" class="bouton bouton--rose">Demander un devis</a>
-    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a href="#contact" class="bouton bouton--rose">Demander un devis <svg><use href="#fleche"/></svg></a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main>
+<nav class="menu-mobile" id="menu-mobile" aria-label="Menu" aria-hidden="true">
+  <a href="#prestations">Prestations</a>
+  <a href="#qui">Qui suis-je&nbsp;?</a>
+  <a href="#etapes">Comment ça se <em>passe</em>&nbsp;?</a>
+  <a href="#galerie">Galerie</a>
+  <a href="#contact" class="bouton bouton--rose">Demander un devis <svg><use href="#fleche"/></svg></a>
+  <div class="menu-mobile__contact"><span>06 34 18 65 64</span><span>contact-info@stellevent.com</span></div>
+</nav>
+
+<main id="contenu">
+
 <section class="hero">
   <div class="conteneur">
-    <div class="hero__bloc">
-      <div style="position:relative;z-index:1">
-        <span class="pastille">Créatrice d'événements sur mesure</span>
-        <h1>Donner vie à vos plus <em>beaux</em> événements</h1>
-        <p>Mariages, fêtes privées, événements d'entreprise : je conçois, décore et coordonne chaque moment sur mesure, pour que vous n'ayez plus qu'à en profiter.</p>
-        <div class="hero__actions">
-          <a href="#contact" class="bouton bouton--rose">Parlons de votre projet <svg><use href="#fleche"/></svg></a>
-          <a href="#prestations" class="bouton bouton--ligne">Mes prestations</a>
-        </div>
+    <div class="hero__texte">
+      <span class="surtitre">Créatrice d'événements sur mesure</span>
+      <h1>Donner vie à vos plus <span class="souligne">beaux<svg viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path d="M4 20C60 6 140 4 296 16"/></svg></span> événements</h1>
+      <p>Mariages, fêtes privées, événements d'entreprise : je conçois, décore et coordonne chaque moment sur mesure, pour que vous n'ayez plus qu'à en profiter.</p>
+      <div class="hero__actions">
+        <a href="#contact" class="bouton bouton--rose">Parlons de votre projet <svg><use href="#fleche"/></svg></a>
+        <a href="#prestations" class="bouton bouton--clair">Mes prestations</a>
       </div>
-      <div class="hero__visuel">
-        <div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/arche-anniversaire.webp)" role="img" aria-label="Arche de ballons pour un anniversaire"></div>
-        <div class="sticker">Premier<br>échange<br>offert</div>
+      <div class="hero__univers">
+        <small>J'organise</small>
+        <a class="pill" href="mariage.html"><i></i>Mariages</a>
+        <a class="pill" href="evenements-prives.html"><i></i>Fêtes privées</a>
+        <a class="pill" href="evenements-professionnels.html"><i></i>Événements d'entreprise</a>
       </div>
     </div>
-  </div>
-</section>
-
-<div class="univers"><div class="conteneur"><span>Mariages</span><span>Anniversaires</span><span>Baptêmes</span><span>Baby showers</span><span>EVJF et EVG</span><span>Séminaires</span><span>Soirées d'entreprise</span><span>Inaugurations</span></div></div>
-
-<section class="section qui" id="qui">
-  <div class="conteneur">
-    <div class="qui__photo">
-      <img src="assets/portrait-stella.jpg" alt="Stella, fondatrice de Stell'Event">
-      <div class="badge">Stella<small>Fondatrice de Stell'Event</small></div>
-    </div>
-    <div>
-      <span class="pastille">Qui suis-je&nbsp;?</span>
-      <h2>Des souvenirs <em>inoubliables</em>, sans le stress</h2>
-      <p>Animée par le goût du challenge, le sens du détail et une énergie débordante, j'ai fondé Stell'Event pour apporter un souffle nouveau à vos réceptions.</p>
-      <p>Mariage, séminaire, soirée privée ou lancement de produit : ma mission est de donner vie à vos idées les plus audacieuses.</p>
-      <div class="piliers">
-        <div class="pilier"><img src="assets/photos-provisoires/carte-moodboard.webp" alt="Moodboard d'inspiration"><div><b>L'écoute et la créativité</b><span>Un concept original, adapté à votre identité et à votre budget.</span></div></div>
-        <div class="pilier"><img src="assets/photos-provisoires/carte-carnet-mariage.webp" alt="Carnet de préparation de mariage"><div><b>La rigueur</b><span>Les meilleurs prestataires et chaque détail logistique anticipé.</span></div></div>
-        <div class="pilier"><img src="assets/photos-provisoires/carte-mains.webp" alt="Mains qui se tiennent"><div><b>L'humain</b><span>Une présence bienveillante et réactive, du premier rendez-vous au démontage.</span></div></div>
+    <div class="collage" aria-hidden="true">
+      <div class="collage__photo collage__photo--1"><img src="assets/photos-provisoires/centre-de-table-fleurs.webp" alt=""></div>
+      <div class="collage__photo collage__photo--2"><img src="assets/photos-provisoires/anniversaire-ballons-roses.webp" alt=""></div>
+      <div class="collage__photo collage__photo--3"><img src="assets/photos-provisoires/table-roses-bougies.webp" alt=""></div>
+      <div class="sceau">
+        <svg viewBox="0 0 140 140"><defs><path id="cercle" d="M70 70m-52 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0"/></defs><text><textPath href="#cercle" textLength="318" lengthAdjust="spacing">Premier échange · sans engagement · </textPath></text></svg>
+        <b>offert</b>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section" id="prestations" style="padding-top:20px">
+<div class="bandeau-cadre">
+<div class="bandeau" aria-hidden="true">
+  <div class="bandeau__piste"><span>Mariages</span><i></i><span>Anniversaires</span><i></i><span>Baptêmes</span><i></i><span>Baby showers</span><i></i><span>EVJF et EVG</span><i></i><span>Séminaires</span><i></i><span>Soirées d'entreprise</span><i></i><span>Inaugurations</span><i></i></div>
+  <div class="bandeau__piste"><span>Mariages</span><i></i><span>Anniversaires</span><i></i><span>Baptêmes</span><i></i><span>Baby showers</span><i></i><span>EVJF et EVG</span><i></i><span>Séminaires</span><i></i><span>Soirées d'entreprise</span><i></i><span>Inaugurations</span><i></i></div>
+</div>
+</div>
+
+<section class="manifeste">
   <div class="conteneur">
-    <div class="titre-centre">
-      <span class="pastille">Prestations</span>
-      <h2>Chaque occasion mérite sa <em>fête</em></h2>
+    <p>Vous rêvez votre événement, <em>Stell'Event</em> le réalise. Des souvenirs inoubliables, pensés sur mesure et libérés du stress de l'organisation.</p>
+    <div class="manifeste__signature revele"><img src="assets/portrait-stella.jpg" alt="">Stella, fondatrice de Stell'Event</div>
+  </div>
+</section>
+
+<section class="section" id="prestations" style="padding-top:40px">
+  <div class="conteneur">
+    <div class="tete revele">
+      <div><span class="surtitre">Prestations</span><h2>Chaque occasion mérite sa <em>fête</em></h2></div>
       <p>Organisation complète, décoration seule ou les deux : chaque formule s'adapte à votre projet et à votre budget.</p>
     </div>
-    <div class="cartes">
-      <article class="carte carte--1"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/allee-ceremonie.webp)" role="img" aria-label="Allée de cérémonie"></div><div class="carte__corps"><h3>Mariage</h3><p>Organisation de A à Z, scénographie et décoration, ou la formule Duo, de la première idée jusqu'au «&nbsp;Oui&nbsp;».</p><a href="mariage.html">Découvrir <svg><use href="#fleche"/></svg></a></div></article>
-      <article class="carte carte--2"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/ballons-pastel.webp)" role="img" aria-label="Ballons pastel"></div><div class="carte__corps"><h3>Événements privés</h3><p>Anniversaires, baptêmes, baby showers, EVJF et EVG, demandes en mariage : des moments à célébrer comme ils le méritent.</p><a href="evenements-prives.html">Découvrir <svg><use href="#fleche"/></svg></a></div></article>
-      <article class="carte carte--3"><div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/soiree-entreprise-lumiere.webp)" role="img" aria-label="Soirée d'entreprise"></div><div class="carte__corps"><h3>Événements d'entreprise</h3><p>Séminaires, soirées de fin d'année, inaugurations, lancements de produit, dîners de gala : votre image mise en scène.</p><a href="evenements-professionnels.html">Découvrir <svg><use href="#fleche"/></svg></a></div></article>
+    <div class="prestations">
+      <a class="presta revele" href="mariage.html">
+        <img src="assets/photos-provisoires/allee-ceremonie.webp" alt="">
+        <span class="presta__num">01</span>
+        <h3>Mariage</h3>
+        <p>Organisation de A à Z, scénographie et décoration, ou la formule Duo, de la première idée jusqu'au «&nbsp;Oui&nbsp;».</p>
+        <span class="lien-fleche">Découvrir <svg><use href="#fleche"/></svg></span>
+      </a>
+      <a class="presta revele" href="evenements-prives.html">
+        <img src="assets/photos-provisoires/arche-anniversaire.webp" alt="">
+        <span class="presta__num">02</span>
+        <h3>Événements privés</h3>
+        <p>Anniversaires, baptêmes, baby showers, EVJF et EVG, demandes en mariage : des moments à célébrer comme ils le méritent.</p>
+        <span class="lien-fleche">Découvrir <svg><use href="#fleche"/></svg></span>
+      </a>
+      <a class="presta revele" href="evenements-professionnels.html">
+        <img src="assets/photos-provisoires/soiree-entreprise-lumiere.webp" alt="">
+        <span class="presta__num">03</span>
+        <h3>Événements d'entreprise</h3>
+        <p>Séminaires, soirées de fin d'année, inaugurations, lancements de produit, dîners de gala : votre image mise en scène.</p>
+        <span class="lien-fleche">Découvrir <svg><use href="#fleche"/></svg></span>
+      </a>
     </div>
   </div>
 </section>
 
-<section class="section confiance" id="confiance">
+<section class="section section--blush qui" id="qui">
   <div class="conteneur">
-    <div class="confiance__photo">
-      <div class="photo-attente avec-photo" style="background-image:url(assets/photos-provisoires/salle-de-reception.webp)" role="img" aria-label="Salle de réception"></div>
-      <div class="sticker">100&nbsp;%<br>sur<br>mesure</div>
+    <div class="qui__photo revele-zoom">
+      <img src="assets/portrait-stella.jpg" alt="Stella, fondatrice de Stell'Event">
+      <div class="qui__badge">Stella<small>Fondatrice de Stell'Event</small></div>
     </div>
-    <div>
-      <span class="pastille">L'engagement Stell'Event</span>
-      <h2>Pourquoi me faire <em>confiance</em>&nbsp;?</h2>
-      <p class="confiance__intro">Que ce soit pour un événement d'entreprise, un lancement, un séminaire ou une célébration privée, mon engagement est le même : faire de votre journée une réussite totale.</p>
-      <ul class="atouts">
-        <li><img src="assets/photos-provisoires/carte-marque-places.webp" alt="Marque-places personnalisés"><span><b>100 % personnalisé</b> : chaque détail est imaginé selon votre personnalité et vos goûts.</span></li>
-        <li><img src="assets/photos-provisoires/carte-toast.webp" alt="Toast au champagne"><span><b>Zéro charge mentale</b> : vous êtes l'invité d'honneur de votre propre événement.</span></li>
-        <li><img src="assets/photos-provisoires/carte-telephone.webp" alt="Organisatrice au téléphone"><span><b>Un interlocuteur unique</b> : une gestion fluide et réactive de tous vos prestataires.</span></li>
-        <li><img src="assets/photos-provisoires/carte-planning-cafe.webp" alt="Planning et café"><span><b>Respect de votre budget</b> : des solutions créatives et optimisées, des devis clairs.</span></li>
-        <li><img src="assets/photos-provisoires/carte-bouquet.webp" alt="Bouquet pastel"><span><b>Une signature créative</b> : des événements modernes, fluides et élégants.</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="section etapes" id="etapes">
-  <div class="conteneur">
-    <div class="titre-centre">
-      <span class="pastille" style="background:var(--blanc)">Comment ça se passe&nbsp;?</span>
-      <h2>De l'idée au jour J, en <em>4 étapes</em></h2>
-    </div>
-    <div class="etapes__liste">
-      <div class="etape"><b>1</b><h3>Parlons de votre projet</h3><p>Un premier échange offert, par téléphone, en visio ou autour d'un café.</p></div>
-      <div class="etape"><b>2</b><h3>Imaginons votre événement</h3><p>Thème, prestataires, scénographie et rétroplanning : un concept qui vous ressemble.</p></div>
-      <div class="etape"><b>3</b><h3>Un devis sur mesure</h3><p>Une proposition claire, détaillée et ajustée à votre budget. Pas de mauvaise surprise.</p></div>
-      <div class="etape"><b>4</b><h3>Place à la magie</h3><p>Le jour J, je coordonne tout en coulisses. Vous profitez de chaque instant.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="appel">
-  <div class="conteneur">
-    <div class="appel__bloc">
-      <span class="pastille">Une date à fêter&nbsp;?</span>
-      <h2>Vous rêvez votre événement, <em>Stell'Event</em> le réalise.</h2>
-      <a href="#contact" class="bouton bouton--blanc">Demander un devis gratuit <svg><use href="#fleche"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="conteneur">
-    <div>
-      <span class="pastille">Contact</span>
-      <h2>Racontez-moi <em>votre</em> projet</h2>
-      <div class="contact__infos">
-        <a href="tel:+33634186564"><i><svg><use href="#tel"/></svg></i>06 34 18 65 64</a>
-        <a href="mailto:contact-info@stellevent.com"><i><svg><use href="#mail"/></svg></i>contact-info@stellevent.com</a>
-        <a href="#"><i><svg><use href="#insta"/></svg></i>@stell_event sur Instagram et TikTok</a>
+    <div class="qui__texte">
+      <span class="surtitre revele">Qui suis-je&nbsp;?</span>
+      <h2 class="revele">Des souvenirs <em>inoubliables</em>, sans le stress</h2>
+      <p class="revele">Animée par le goût du challenge, le sens du détail et une énergie débordante, j'ai fondé Stell'Event pour apporter un souffle nouveau à vos réceptions.</p>
+      <p class="revele">Mariage, séminaire, soirée privée ou lancement de produit : ma mission est de donner vie à vos idées les plus audacieuses.</p>
+      <div class="piliers">
+        <div class="pilier revele"><img src="assets/photos-provisoires/carte-moodboard.webp" alt=""><b>L'écoute et la créativité</b><span>Un concept original, adapté à votre identité et à votre budget.</span></div>
+        <div class="pilier revele"><img src="assets/photos-provisoires/carte-carnet-mariage.webp" alt=""><b>La rigueur</b><span>Les meilleurs prestataires et chaque détail logistique anticipé.</span></div>
+        <div class="pilier revele"><img src="assets/photos-provisoires/carte-mains.webp" alt=""><b>L'humain</b><span>Une présence bienveillante et réactive, du premier rendez-vous au démontage.</span></div>
       </div>
     </div>
-    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Message envoyé (maquette)'">
-      <h3>Demande de devis</h3>
-      <div class="form__ligne"><label>Nom<input required autocomplete="name"></label><label>E-mail<input type="email" required autocomplete="email"></label></div>
-      <div class="form__ligne"><label>Type d'événement<select><option>Mariage</option><option>Événement privé</option><option>Événement d'entreprise</option></select></label><label>Date envisagée<input type="date"></label></div>
-      <label>Votre projet<textarea rows="4"></textarea></label>
-      <button class="bouton bouton--rose">Envoyer ma demande <svg><use href="#fleche"/></svg></button>
-    </form>
   </div>
 </section>
+
+<section class="section section--nuit confiance" id="confiance">
+  <div class="conteneur">
+    <div class="confiance__colle">
+      <span class="surtitre surtitre--clair">L'engagement Stell'Event</span>
+      <h2>Pourquoi me faire <em>confiance</em>&nbsp;?</h2>
+      <p>Que ce soit pour un événement d'entreprise, un lancement, un séminaire ou une célébration privée, mon engagement est le même : faire de votre journée une réussite totale.</p>
+      <div class="photo"><img src="assets/photos-provisoires/salle-de-reception.webp" alt="Salle de réception dressée"></div>
+    </div>
+    <ul class="atouts">
+      <li class="atout revele"><img src="assets/photos-provisoires/carte-marque-places.webp" alt=""><div><small>01</small><h3>100 % personnalisé</h3><p>Chaque détail est imaginé selon votre personnalité et vos goûts.</p></div></li>
+      <li class="atout revele"><img src="assets/photos-provisoires/carte-toast.webp" alt=""><div><small>02</small><h3>Zéro charge mentale</h3><p>Vous êtes l'invité d'honneur de votre propre événement.</p></div></li>
+      <li class="atout revele"><img src="assets/photos-provisoires/carte-telephone.webp" alt=""><div><small>03</small><h3>Un interlocuteur unique</h3><p>Une gestion fluide et réactive de tous vos prestataires.</p></div></li>
+      <li class="atout revele"><img src="assets/photos-provisoires/carte-planning-cafe.webp" alt=""><div><small>04</small><h3>Respect de votre budget</h3><p>Des solutions créatives et optimisées, des devis clairs.</p></div></li>
+      <li class="atout revele"><img src="assets/photos-provisoires/carte-bouquet.webp" alt=""><div><small>05</small><h3>Une signature créative</h3><p>Des événements modernes, fluides et élégants.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="etapes">
+  <div class="conteneur">
+    <div class="tete tete--centre revele"><span class="surtitre">Comment ça se passe&nbsp;?</span><h2>De l'idée au jour J, en <em>4 étapes</em></h2></div>
+    <div class="etapes">
+      <div class="etapes__ligne" aria-hidden="true"></div>
+      <div class="etape revele"><b>1</b><h3>Parlons de votre projet</h3><p>Un premier échange offert, par téléphone, en visio ou autour d'un café.</p></div>
+      <div class="etape revele"><b>2</b><h3>Imaginons votre événement</h3><p>Thème, prestataires, scénographie et rétroplanning : un concept qui vous ressemble.</p></div>
+      <div class="etape revele"><b>3</b><h3>Un devis sur mesure</h3><p>Une proposition claire, détaillée et ajustée à votre budget. Pas de mauvaise surprise.</p></div>
+      <div class="etape revele"><b>4</b><h3>Place à la magie</h3><p>Le jour J, je coordonne tout en coulisses. Vous profitez de chaque instant.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--blush" id="galerie">
+  <div class="conteneur">
+    <div class="tete revele"><div><span class="surtitre">Galerie</span><h2>Un avant-goût de <em>l'univers</em></h2></div><p>Décors, tables, fêtes et réceptions : un aperçu de l'ambiance Stell'Event.</p></div>
+    <div class="galerie">
+      <figure class="revele-zoom"><img src="assets/photos-provisoires/hortensias-roses.webp" alt="Hortensias roses"><figcaption>Fleurs</figcaption></figure>
+      <figure class="revele-zoom"><img src="assets/photos-provisoires/baby-shower-lettres.webp" alt="Décor de baby shower"><figcaption>Baby shower</figcaption></figure>
+      <figure class="revele-zoom"><img src="assets/photos-provisoires/table-fleurie-coloree.webp" alt="Table fleurie"><figcaption>Art de la table</figcaption></figure>
+      <figure class="revele-zoom"><img src="assets/photos-provisoires/table-des-maries.webp" alt="Table des mariés"><figcaption>Mariage</figcaption></figure>
+      <figure class="revele-zoom"><img src="assets/photos-provisoires/ballons-pastel.webp" alt="Ballons pastel"><figcaption>Anniversaire</figcaption></figure>
+      <figure class="revele-zoom"><img src="assets/photos-provisoires/diner-entreprise-fleuri.webp" alt="Dîner d'entreprise"><figcaption>Entreprise</figcaption></figure>
+      <figure class="revele-zoom"><img src="assets/photos-provisoires/centre-de-table-fleurs.webp" alt="Centre de table fleuri"><figcaption>Décoration</figcaption></figure>
+      <figure class="revele-zoom"><img src="assets/photos-provisoires/salle-de-reception.webp" alt="Salle de réception"><figcaption>Réception</figcaption></figure>
+    </div>
+    <div class="galerie__suite"><a class="bouton bouton--nuit" href="#"><svg><use href="#insta"/></svg>Plus de créations sur Instagram</a></div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="conteneur">
+    <div class="contact__carte revele-zoom">
+      <div class="contact__infos">
+        <span class="surtitre surtitre--clair">Contact</span>
+        <h2>Racontez-moi <em>votre</em> projet</h2>
+        <p>Le premier échange est offert et sans engagement : par téléphone, en visio ou autour d'un café.</p>
+        <a class="contact__lien" href="tel:+33634186564"><i><svg><use href="#tel"/></svg></i><span><small>Téléphone</small>06 34 18 65 64</span></a>
+        <a class="contact__lien" href="mailto:contact-info@stellevent.com"><i><svg><use href="#mail"/></svg></i><span><small>E-mail</small>contact-info@stellevent.com</span></a>
+        <a class="contact__lien" href="#"><i><svg><use href="#insta"/></svg></i><span><small>Instagram</small>@stell_event</span></a>
+        <a class="contact__lien" href="#"><i><svg><use href="#tiktok"/></svg></i><span><small>TikTok</small>@stell_event</span></a>
+      </div>
+      <form class="devis" novalidate>
+        <p class="form__titre">Demande de devis</p>
+        <fieldset>
+          <legend>Votre événement</legend>
+          <div class="choix">
+            <label><input type="radio" name="type" value="mariage" checked><span>Mariage</span></label>
+            <label><input type="radio" name="type" value="prive"><span>Événement privé</span></label>
+            <label><input type="radio" name="type" value="entreprise"><span>Événement d'entreprise</span></label>
+          </div>
+        </fieldset>
+        <div class="form__ligne">
+          <div class="champ"><input id="nom" placeholder=" " autocomplete="name"><label for="nom">Nom et prénom</label></div>
+          <div class="champ"><input id="mail" type="email" placeholder=" " autocomplete="email"><label for="mail">E-mail</label></div>
+        </div>
+        <div class="form__ligne">
+          <div class="champ"><input id="date" type="date"><label for="date">Date envisagée</label></div>
+          <div class="champ"><input id="invites" type="number" min="1" placeholder=" " inputmode="numeric"><label for="invites">Nombre d'invités (environ)</label></div>
+        </div>
+        <div class="champ"><textarea id="projet" placeholder=" "></textarea><label for="projet">Votre projet, vos envies</label></div>
+        <div class="form__bas">
+          <small>Maquette : aucun message n'est réellement envoyé.</small>
+          <button type="submit" class="bouton bouton--rose">Envoyer ma demande <svg><use href="#fleche"/></svg></button>
+        </div>
+        <div class="form__merci" tabindex="-1">
+          <div class="coche"><svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3>Merci, à très vite&nbsp;!</h3>
+          <p>Votre demande est bien partie. Je reviens vers vous pour organiser notre premier échange.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer class="pied">
   <div class="conteneur">
-    <div class="pied__logo"><img src="assets/logo-stellevent-2.webp" alt="Stell'Event"></div>
-    <nav><a href="#qui">Qui suis-je&nbsp;?</a><a href="#prestations">Prestations</a><a href="#etapes">Comment ça se passe&nbsp;?</a><a href="#contact">Contact</a></nav>
-    <a href="#contact" class="bouton bouton--rose">Demander un devis</a>
-    <div class="pied__bas"><span>© 2026 Stell'Event</span><span><a href="#">Mentions légales</a><a href="#">Confidentialité</a></span></div>
+    <div class="pied__haut">
+      <div>
+        <div class="pied__logo"><img src="assets/logo-stellevent-2.webp" alt="Stell'Event"></div>
+        <p>Créatrice d'événements sur mesure : mariages, fêtes privées et événements d'entreprise, imaginés et coordonnés avec soin.</p>
+      </div>
+      <div><h4>Prestations</h4><nav><a href="mariage.html">Mariage</a><a href="evenements-prives.html">Événements privés</a><a href="evenements-professionnels.html">Événements d'entreprise</a></nav></div>
+      <div><h4>Contact</h4><nav><a href="tel:+33634186564">06 34 18 65 64</a><a href="mailto:contact-info@stellevent.com">contact-info@stellevent.com</a><a href="#">Instagram @stell_event</a><a href="#">TikTok @stell_event</a></nav></div>
+    </div>
+    <div class="pied__grand" aria-hidden="true">Stell'Event</div>
+    <div class="pied__bas"><span>© 2026 Stell'Event</span><nav><a href="#">Mentions légales</a><a href="#">Confidentialité</a></nav></div>
   </div>
 </footer>
 
-<script src="assets/festive.js"></script>
+<div class="barre-devis"><span>Premier échange offert</span><a href="#contact" class="bouton bouton--rose">Demander un devis <svg><use href="#fleche"/></svg></a></div>
+
+<script src="v2.js"></script>
 </body>
 </html>
