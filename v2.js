@@ -43,6 +43,12 @@
     if (contact) new IntersectionObserver(([e]) => { contactVisible = e.isIntersecting; maj(); }, { threshold: .15 }).observe(contact);
   }
 
+  // Arrivee depuis une autre page sur une ancre (#contact) : se recaler une fois les images chargees
+  if (location.hash.length > 1) {
+    const cible = document.getElementById(location.hash.slice(1));
+    if (cible) addEventListener('load', () => cible.scrollIntoView({ behavior: 'instant', block: 'start' }));
+  }
+
   // Formulaire de la maquette : rien n'est envoye
   const form = document.querySelector('form.devis');
   if (form) form.addEventListener('submit', e => {
