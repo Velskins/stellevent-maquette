@@ -18,7 +18,6 @@ Photos libres d'Unsplash (licence Unsplash), seulement pour montrer le style à 
 | `tir-a-la-corde.webp` | https://unsplash.com/photos/ (image `photo-1776243773206-a29b683c97fb`) |
 | `course-en-sac.webp` | https://unsplash.com/photos/ (image `photo-1756113439026-248329d593cc`) |
 | `pere-noel.webp` | https://unsplash.com/photos/ (image `photo-1608636852311-1c03f68275a8`) |
-| `loto-jetons.webp` | https://unsplash.com/photos/ (image `photo-1773425350120-c1ca2bc04c2b`) |
 | `fanions-roses.webp` | https://unsplash.com/photos/ (image `photo-1761840472298-0571098b7331`) |
 | `carte-carnet-liste.webp` | https://unsplash.com/photos/ (image `photo-1484480974693-6ca0a78fb36b`) |
 | `arche-ballons-jardin.webp` | https://unsplash.com/photos/ (image `photo-1597509679245-6fe7e1d7781c`) |
@@ -27,3 +26,8 @@ Photos libres d'Unsplash (licence Unsplash), seulement pour montrer le style à 
 | `table-anniversaire-bleue.webp` | https://unsplash.com/photos/ (image `photo-1777332546803-f2c43fa00906`) |
 | `gateaux-etoiles.webp` | https://unsplash.com/photos/ (image `photo-1630845253081-563d2be188ec`) |
 | `ballons-herbe.webp` | https://unsplash.com/photos/ (image `photo-1797960139784-7c5077812110`) |
+| `carte-boussole.webp` | https://unsplash.com/photos/ (image `photo-1603623898218-0cb7f493309b`) |
+| `soiree-a-theme.webp` | https://unsplash.com/photos/ (image `photo-1738156674456-97cdf7793bb7`) |
+| `equipe-fin-de-saison.webp` | https://unsplash.com/photos/ (image `photo-1759694384846-fe2e5c46e76e`) |
+| `chaises-colorees.webp` | https://unsplash.com/photos/ (image `photo-1774353160624-5d633afc88df`) |
+| `loto-boules.webp` | https://unsplash.com/photos/ (image `photo-1757689216934-8c7907b44a28`) |

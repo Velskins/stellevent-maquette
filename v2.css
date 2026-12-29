@@ -294,6 +294,12 @@ form.envoye .form__merci{display:block}
 .carte-info div{padding:28px 28px 32px}
 .carte-info h3{font-size:26px;margin-bottom:10px}
 .carte-info p{font-size:15.5px;color:var(--texte-2)}
+/* Evenements associatifs : 8 cartes, 4 par ligne, 2 par ligne sur tablette et telephone (texte court sur telephone) */
+.cartes-info--huit{grid-template-columns:repeat(4,1fr);gap:22px}
+.cartes-info--huit .carte-info{border-radius:26px}
+.cartes-info--huit .carte-info div{padding:22px 22px 26px}
+.cartes-info--huit h3{font-size:22px;line-height:1.15}
+.carte-info .court{display:none}
 
 /* Engagements des pages : un titre et du texte, sans cartes */
 .promesse{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
@@ -347,7 +353,7 @@ form.envoye .form__merci{display:block}
   .tete{flex-direction:column;align-items:flex-start}
   .tete--centre{align-items:center}
   .formule{gap:50px}
-  .cartes-info{grid-template-columns:1fr 1fr}
+  .cartes-info,.cartes-info--huit{grid-template-columns:1fr 1fr}
   .promesse{grid-template-columns:1fr;gap:28px}
   .qui__photo{order:2}
   .qui .conteneur{gap:60px}
@@ -390,6 +396,15 @@ form.envoye .form__merci{display:block}
 .page-sombre .entete:not(.defile) .logo-couleur{display:none}
 .page-sombre .entete:not(.defile) .logo-blanc{display:block}
 .page-hero .fil,.page-hero p{text-shadow:0 1px 12px rgba(20,30,63,.55)}
+@media (max-width:680px){
+  .cartes-info--huit{grid-template-columns:1fr 1fr;gap:12px}
+  .cartes-info--huit .carte-info{border-radius:18px}
+  .cartes-info--huit .carte-info div{padding:14px 14px 18px}
+  .cartes-info--huit h3{font-size:17px;margin-bottom:6px;overflow-wrap:break-word}
+  .cartes-info--huit p{font-size:14px;line-height:1.4}
+  .cartes-info--huit .long{display:none}
+  .cartes-info--huit .court{display:block}
+}
 /* Sur un ecran tactile il n'y a pas de survol : les legendes restent visibles */
 @media (hover:none){.galerie figcaption{opacity:1;transform:none}}
 
