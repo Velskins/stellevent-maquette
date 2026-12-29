@@ -6,16 +6,22 @@
   const menuMobile = document.querySelector('.menu-mobile');
 
   // En-tete : fond au defilement, se cache en descendant, revient en remontant
+  // Pendant l'arrivee sur une section (clic sur une ancre), il reste cache pour ne pas couvrir le titre
   let dernier = 0;
+  let versAncre = location.hash.length > 1;
   const majEntete = () => {
     const y = window.scrollY;
     entete.classList.toggle('defile', y > 30);
-    const descend = y > dernier && y > 500 && !corps.classList.contains('menu-ouvert');
+    const descend = (versAncre || y > dernier) && y > 500 && !corps.classList.contains('menu-ouvert');
     entete.classList.toggle('cache', descend);
     dernier = y;
   };
   addEventListener('scroll', majEntete, { passive: true });
   majEntete();
+  document.querySelectorAll('a[href*="#"]').forEach(a => a.addEventListener('click', () => {
+    if (a.hash.length > 1 && a.pathname === location.pathname) versAncre = true;
+  }));
+  ['wheel', 'touchmove', 'pointerdown', 'keydown'].forEach(t => addEventListener(t, () => { versAncre = false; }, { passive: true, capture: true }));
 
   // Menu telephone
   const fermerMenu = () => {

@@ -4,8 +4,6 @@ Photos libres d'Unsplash (licence Unsplash), seulement pour montrer le style à 
 
 | Fichier | Photo Unsplash |
 |---|---|
-| `centre-de-table-fleurs.webp` | https://unsplash.com/photos/ (image `photo-1662553824684-16a98bf8115e`) |
-| `table-roses-bougies.webp` | https://unsplash.com/photos/ (image `photo-1527678826328-0597f0250279`) |
 | `table-fleurie-coloree.webp` | https://unsplash.com/photos/ (image `photo-1750735698449-6444e0424cbd`) |
 | `hortensias-roses.webp` | https://unsplash.com/photos/ (image `photo-1782038522861-22e8c23c96e5`) |
 | `anniversaire-ballons-roses.webp` | https://unsplash.com/photos/ (image `photo-1741969494307-55394e3e4071`) |
@@ -29,3 +27,7 @@ Photos libres d'Unsplash (licence Unsplash), seulement pour montrer le style à 
 | `loto-jetons.webp` | https://unsplash.com/photos/ (image `photo-1773425350120-c1ca2bc04c2b`) |
 | `fanions-roses.webp` | https://unsplash.com/photos/ (image `photo-1761840472298-0571098b7331`) |
 | `carte-carnet-liste.webp` | https://unsplash.com/photos/ (image `photo-1484480974693-6ca0a78fb36b`) |
+| `arche-ballons-jardin.webp` | https://unsplash.com/photos/ (image `photo-1597509679245-6fe7e1d7781c`) |
+| `cocktail-entreprise.webp` | https://unsplash.com/photos/ (image `photo-1768508663341-ed48fd1e69d8`) |
+| `confettis.webp` | https://unsplash.com/photos/ (image `photo-1501594274184-e8ac81671c76`) |
+| `table-anniversaire-bleue.webp` | https://unsplash.com/photos/ (image `photo-1777332546803-f2c43fa00906`) |
