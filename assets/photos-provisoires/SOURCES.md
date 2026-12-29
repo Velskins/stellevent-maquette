@@ -5,7 +5,6 @@ Photos libres d'Unsplash (licence Unsplash), seulement pour montrer le style à 
 | Fichier | Photo Unsplash |
 |---|---|
 | `table-fleurie-coloree.webp` | https://unsplash.com/photos/ (image `photo-1750735698449-6444e0424cbd`) |
-| `hortensias-roses.webp` | https://unsplash.com/photos/ (image `photo-1782038522861-22e8c23c96e5`) |
 | `anniversaire-ballons-roses.webp` | https://unsplash.com/photos/ (image `photo-1741969494307-55394e3e4071`) |
 | `ballons-pastel.webp` | https://unsplash.com/photos/ (image `photo-1768776182359-75ecacc8735d`) |
 | `arche-anniversaire.webp` | https://unsplash.com/photos/ (image `photo-1774290687117-eb1769c33df3`) |
@@ -15,11 +14,6 @@ Photos libres d'Unsplash (licence Unsplash), seulement pour montrer le style à 
 | `baby-shower-lettres.webp` | https://unsplash.com/photos/ (image `photo-1768776181652-d640d88a75f0`) |
 | `carte-moodboard.webp` | https://unsplash.com/photos/ (image `photo-1719938570902-6fe35719cde9`) |
 | `carte-mains.webp` | https://unsplash.com/photos/ (image `photo-1564020435666-f67ed5319a32`) |
-| `carte-marque-places.webp` | https://unsplash.com/photos/ (image `photo-1542617270-ca45a284c846`) |
-| `carte-toast.webp` | https://unsplash.com/photos/ (image `photo-1628336707631-68131ca720c3`) |
-| `carte-telephone.webp` | https://unsplash.com/photos/ (image `photo-1520333789090-1afc82db536a`) |
-| `carte-planning-cafe.webp` | https://unsplash.com/photos/ (image `photo-1506784983877-45594efa4cbe`) |
-| `carte-bouquet.webp` | https://unsplash.com/photos/ (image `photo-1708077809012-4740dd43bd53`) |
 | `fete-fanions.webp` | https://unsplash.com/photos/ (image `photo-1562874662-050427780b20`) |
 | `tir-a-la-corde.webp` | https://unsplash.com/photos/ (image `photo-1776243773206-a29b683c97fb`) |
 | `course-en-sac.webp` | https://unsplash.com/photos/ (image `photo-1756113439026-248329d593cc`) |
@@ -31,3 +25,5 @@ Photos libres d'Unsplash (licence Unsplash), seulement pour montrer le style à 
 | `cocktail-entreprise.webp` | https://unsplash.com/photos/ (image `photo-1768508663341-ed48fd1e69d8`) |
 | `confettis.webp` | https://unsplash.com/photos/ (image `photo-1501594274184-e8ac81671c76`) |
 | `table-anniversaire-bleue.webp` | https://unsplash.com/photos/ (image `photo-1777332546803-f2c43fa00906`) |
+| `gateaux-etoiles.webp` | https://unsplash.com/photos/ (image `photo-1630845253081-563d2be188ec`) |
+| `ballons-herbe.webp` | https://unsplash.com/photos/ (image `photo-1797960139784-7c5077812110`) |

@@ -24,19 +24,24 @@
   ['wheel', 'touchmove', 'pointerdown', 'keydown'].forEach(t => addEventListener(t, () => { versAncre = false; }, { passive: true, capture: true }));
 
   // Menu telephone
+  const horsMenu = document.querySelectorAll('main, .pied, .barre-devis, .entete__logo, .visuellement-cache');
   const fermerMenu = () => {
     corps.classList.remove('menu-ouvert');
     burger.setAttribute('aria-expanded', 'false');
-    menuMobile.setAttribute('aria-hidden', 'true');
+    burger.setAttribute('aria-label', 'Ouvrir le menu');
+    horsMenu.forEach(e => { e.inert = false; });
   };
   burger.addEventListener('click', () => {
     const ouvert = corps.classList.toggle('menu-ouvert');
     burger.setAttribute('aria-expanded', String(ouvert));
-    menuMobile.setAttribute('aria-hidden', String(!ouvert));
-    if (ouvert) menuMobile.querySelector('a').focus();
+    if (!ouvert) return fermerMenu();
+    burger.setAttribute('aria-label', 'Fermer le menu');
+    horsMenu.forEach(e => { e.inert = true; }); // le clavier reste dans le menu
+    menuMobile.querySelector('a').focus();
   });
   menuMobile.querySelectorAll('a').forEach(a => a.addEventListener('click', fermerMenu));
-  addEventListener('keydown', e => { if (e.key === 'Escape') fermerMenu(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && corps.classList.contains('menu-ouvert')) { fermerMenu(); burger.focus(); } });
+  matchMedia('(min-width:1061px)').addEventListener('change', fermerMenu);
 
   // Barre « Demander un devis » sur telephone : apres le haut de page, cachee pres du formulaire
   const barre = document.querySelector('.barre-devis');
@@ -57,11 +62,28 @@
 
   // Formulaire de la maquette : rien n'est envoye
   const form = document.querySelector('form.devis');
+  const messages = {
+    nom: () => 'Indiquez votre nom et votre prénom.',
+    email: c => c.validity.valueMissing ? 'Indiquez votre e-mail pour recevoir notre réponse.' : 'Cet e-mail est incomplet. Exemple : prenom@exemple.fr'
+  };
+  const verifier = champ => {
+    const bon = champ.value.trim() !== '' && champ.validity.valid;
+    const erreur = document.getElementById(champ.id + '-erreur');
+    champ.setAttribute('aria-invalid', String(!bon));
+    erreur.hidden = bon;
+    erreur.textContent = bon ? '' : messages[champ.id](champ);
+    return bon;
+  };
+  if (form) form.querySelectorAll('[required]').forEach(c => c.addEventListener('input', () => {
+    if (c.getAttribute('aria-invalid') === 'true') verifier(c);
+  }));
   if (form) form.addEventListener('submit', e => {
     e.preventDefault();
+    const faux = [...form.querySelectorAll('[required]')].filter(c => !verifier(c));
+    if (faux.length) return faux[0].focus();
     const bouton = form.querySelector('button[type=submit]');
     bouton.disabled = true;
-    bouton.firstChild.textContent = 'Envoi... ';
+    bouton.textContent = 'Envoi...';
     setTimeout(() => { form.classList.add('envoye'); form.querySelector('.form__merci').focus(); }, 700);
   });
 })();
